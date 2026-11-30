@@ -48,5 +48,3 @@ I used the evidence from the earlier steps to answer the questions on the sender
 - Reading the timeline in order shows what happened and when, which supports a clear report.
 - Critical severity incidents always need to be given higher priority.
 
-## Next Steps
-- _[A topic you want to explore further, such as analyzing email headers or building a phishing playbook]_
