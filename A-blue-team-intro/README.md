@@ -35,4 +35,4 @@ Each room has its own file with:
 
 ## Status
 
-Not started
+In progress
