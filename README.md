@@ -26,8 +26,8 @@ Self-directed cybersecurity student focused on ethical and defensive security. I
 
 | Module | Topic | Status |
 |---|---|---|
-| A | [Blue Team Introduction](./A-blue-team-intro) | In Progress |
-| B | [SOC Team Internals](./B-soc-team-internals) | Not started |
+| A | [Blue Team Introduction](./A-blue-team-intro) | Completed |
+| B | [SOC Team Internals](./B-soc-team-internals) | In Progress |
 | C | [Core SOC Solutions](./C-core-soc-solutions) | Not started |
 | D | [Cyber Defence Frameworks](./D-cyber-defence-frameworks) | Not started |
 | E | [Phishing Analysis](./E-phishing-analysis) | Not started |
