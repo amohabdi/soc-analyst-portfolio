@@ -21,8 +21,8 @@ This module covers the Junior Security Analyst role, SOC operations, and human- 
 |---|---|---|
 | Junior Security Analyst Intro | Completed | |
 | SOC Role in Blue Team | Completed | |
-| Humans as Attack Vectors | Not started | |
-| Systems as Attack Vectors | Not started | |
+| Humans as Attack Vectors | Completed | |
+| Systems as Attack Vectors | Completed | |
 
 ## Room Notes Format
 
@@ -35,4 +35,4 @@ Each room has its own file with:
 
 ## Status
 
-In progress
+Completed
